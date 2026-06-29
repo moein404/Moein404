@@ -1,16 +1,28 @@
 ## Hi there 👋
 
 <!--
-**moein404/Moein404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I build things with AI — fast, messy, and real.  
+No fluff. Just projects, commits, and lessons learned the hard way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+-----
+
+### What’s going on here
+
+- 🔨  Building things nobody asked for (yet)
+- 🤖  AI is my pair programmer
+- 🌱  Started. That’s the hardest part.
+
+-----
+
+### A few honest things
+
+I didn’t wait until I was “ready.”  
+I just started.
+
+Everything here is proof of that.
+
+-----
+
+*Build · Break · Repeat*
 -->
